@@ -1,0 +1,313 @@
+{
+  "files": [
+    {
+      "source": "myweirdschool0203.html",
+      "url": "files/myweirdschool0203.html",
+      "bytes": 59504,
+      "sha256": "e446d6a4b6b45dc39bcd95706c996745150b806843ec015c9e2b1ce7ad87d787"
+    },
+    {
+      "source": "listening-library.json",
+      "url": "files/listening-library.json",
+      "bytes": 108567,
+      "sha256": "80dd2a58b20480287c92820648da779fc3264455cf755b86248c672861c98375"
+    },
+    {
+      "source": "LISTENING-LIBRARY.md",
+      "url": "files/LISTENING-LIBRARY.md",
+      "bytes": 865,
+      "sha256": "b74b7ab140d44a089320c341104376481c3cd709943519fa1f466fd6cff32318"
+    },
+    {
+      "source": "_work/build-library.cjs",
+      "url": "files/build-library.cjs",
+      "bytes": 5877,
+      "sha256": "e9f43669dd489e7b132408554245bd64b19b5e37023430be195d6533dfd4216e"
+    },
+    {
+      "source": "_work/verify-library.cjs",
+      "url": "files/verify-library.cjs",
+      "bytes": 3514,
+      "sha256": "802c9d29ede44ef2649504585e33db5e5decf7499e224e498ff4c473d6029526"
+    },
+    {
+      "source": "_work/library-1440.png",
+      "url": "files/library-1440.png",
+      "bytes": 623978,
+      "sha256": "0498980bb8b49ec3ed0bb32f26cc374275fb1f1bf1c38d062f0f2b1cadb21ea0"
+    },
+    {
+      "source": "_work/library-390.png",
+      "url": "files/library-390.png",
+      "bytes": 236484,
+      "sha256": "9db08e90fb58d830370e8416d276844f723634086d51971ac9b76351b9c04350"
+    },
+    {
+      "source": "_work/published-library.html",
+      "url": "files/published-library.html",
+      "bytes": 59479,
+      "sha256": "65dcf51af221dcbd322c8f78e914be792ee225e31b511f11c426b2fa87dd7201"
+    }
+  ],
+  "history": [
+    {
+      "commit": "a6574490c93565e5fbdc61e20bb2d7351658d8d4",
+      "title": "My Weird School TTS Library",
+      "url": "history/a657449.html",
+      "bytes": 59479,
+      "sha256": "65dcf51af221dcbd322c8f78e914be792ee225e31b511f11c426b2fa87dd7201"
+    },
+    {
+      "commit": "8b2f4b819318932f51c6e29ccde303c9b1a5ec1a",
+      "title": "My Weird School #11-4. Are We There Yet?",
+      "url": "history/8b2f4b8.html",
+      "bytes": 11631,
+      "sha256": "b622f614c73a7f40782a5c3ab2393332a24bd3887d54d2b11cb5417fbe8f1fe9"
+    },
+    {
+      "commit": "ae677d647141522b26c8510383ae3f749aefa669",
+      "title": "My Weird School #11-2. Mrs. Kormel's Secret Language",
+      "url": "history/ae677d6.html",
+      "bytes": 10776,
+      "sha256": "ca3ee19d79467a76794a9f9c63db45cea40178bf253b7db830fed97100c9ffeb"
+    },
+    {
+      "commit": "a93d677287dd2b658d714b1682829d63490ecd7f",
+      "title": "My Weird School #11-1. Never kiss your mom in public",
+      "url": "history/a93d677.html",
+      "bytes": 10641,
+      "sha256": "5eecee83dc87f7b6d197921cd8cf6ea60ffc1c23143edf7bdcfcca661f9709bb"
+    },
+    {
+      "commit": "c77a67968b830190ebd1db61353feb8a39a9be1e",
+      "title": "My Weird School #13-10 Downstairs, a mummy awaits",
+      "url": "history/c77a679.html",
+      "bytes": 10659,
+      "sha256": "d47e164b3baf9ea62c23d8d336c9f4614dc329a54f937af75d8148978c89219d"
+    },
+    {
+      "commit": "100e2c951084a0b75fe509c88d177e9e51ea7670",
+      "title": "My Weird School #13-9. Mrs. Patty's Weird House",
+      "url": "history/100e2c9.html",
+      "bytes": 10685,
+      "sha256": "733f50c714f2b06ef54c558e0abc7b36e8910c42af4e20f560e4d046f4523e62"
+    },
+    {
+      "commit": "c9c18cba67a8abedb9741b03b3c376fb0c128d87",
+      "title": "My Weird School #13-7. The Halloween Monster!",
+      "url": "history/c9c18cb.html",
+      "bytes": 10355,
+      "sha256": "1d1df1a0a9dfffae51bd66bacc9da81fce5e37db6d68d208b11dc740fe4fa8ff"
+    },
+    {
+      "commit": "e21cfec4891a753129ebaa9ac97a9bf9cfe23f38",
+      "title": "My Weird School #13-6. Giant Bananas and Two-headed Astronauts",
+      "url": "history/e21cfec.html",
+      "bytes": 10463,
+      "sha256": "ab373ad46641211a1898baec0e3258120f2d48563a4242032e561f468b826136"
+    },
+    {
+      "commit": "237f843606fd47b1ecca40033cfa72e71706d133",
+      "title": "My Weird School #13-ch5. I Rule the School",
+      "url": "history/237f843.html",
+      "bytes": 10342,
+      "sha256": "61157d3113b1f0bed031c1d35d7b01561a646d824acc5210a683683cc0f6b938"
+    },
+    {
+      "commit": "3c3720c35084b20a6c3e6ea055cade512b68f7aa",
+      "title": "My Weird School #13-4. The Emperor Has No Clothes",
+      "url": "history/3c3720c.html",
+      "bytes": 10549,
+      "sha256": "40100204aa1d0664533a389b9e50e153e9050d8880fe9dd44970b633d6cfbf1a"
+    },
+    {
+      "commit": "465b229c7448f82a71401a758f603d9cfdc61f86",
+      "title": "My Weird School #13. Mrs. Patty Is Batty!",
+      "url": "history/465b229.html",
+      "bytes": 10463,
+      "sha256": "49bbfc419dfd0e0bf31e85f89899a9822cc7f6546e40eb9baf8948551aaaf0bb"
+    },
+    {
+      "commit": "2873e5d48d7cb5b57c3a12b39411a7e209f6069e",
+      "title": "My Weird School #13. Mrs. Patty Is Batty!",
+      "url": "history/2873e5d.html",
+      "bytes": 10498,
+      "sha256": "a70297f0652bb7fd15a164fe1bde9061605eba5e0180c171597df969774fbc7d"
+    },
+    {
+      "commit": "7d9eeaa11d77bb8aae561d6943dd4bff8b43c6e9",
+      "title": "My Weird School #4-12, 13. A Hard Bargain",
+      "url": "history/7d9eeaa.html",
+      "bytes": 10340,
+      "sha256": "1b91ecbccc3f344fcfffa98fe5f973f85bf96ef4f25d942a26303750c5ed4068"
+    },
+    {
+      "commit": "ad1d1c3f47e01b41fc667696e5cb5e75fb77a64b",
+      "title": "My Weird School #4-11. The Last Straw",
+      "url": "history/ad1d1c3.html",
+      "bytes": 10279,
+      "sha256": "a2cb035b494bef9638eadbd8aa82e671ed5970074655d28ee525cdeaada18762"
+    },
+    {
+      "commit": "1185c4b513e004ab85d77e8d0f256624689d4942",
+      "title": "My Weird School #4-10. Mr. Klutz Is Getting Weirder",
+      "url": "history/1185c4b.html",
+      "bytes": 10384,
+      "sha256": "5b93db0fcb3285ec681324ffa6bbb6a2f4f0a5b517c79d1ee0ec161542f71b14"
+    },
+    {
+      "commit": "ac7b4e7954735bbba07cc79fd7e2ec64eac5e0f4",
+      "title": "My Weird School #4-9 I Pledge Allegiance to Mr. Klutz",
+      "url": "history/ac7b4e7.html",
+      "bytes": 10479,
+      "sha256": "8e2b4b44251fcc0f18b6ed471a626e9d4b79e669c6eb8a18fe630643465cd9bd"
+    },
+    {
+      "commit": "fa7310b0b8b6050fcc6bea9a50b5196ac3e977f7",
+      "title": "My Weird School #4-8,9 Teacher for a Day",
+      "url": "history/fa7310b.html",
+      "bytes": 10418,
+      "sha256": "c55b121aadd9836d577d45dd05bd5539390c6b912615b0efe89b1eacde4a9222"
+    },
+    {
+      "commit": "f1201853279a8373494c848e068c7e6e9058123c",
+      "title": "My Weird School #4-8,9 Teacher for a Day",
+      "url": "history/f120185.html",
+      "bytes": 10431,
+      "sha256": "14b586dbfcd4fbdbcf56ccc795c55bd8c74e715bff2bffed5cfd5cb1838bd7c8"
+    },
+    {
+      "commit": "de2ee963f5e12abe3f00313aa756effaac658d61",
+      "title": "My Weird School #4-6,7 The Chocolate Party",
+      "url": "history/de2ee96.html",
+      "bytes": 10545,
+      "sha256": "478a5131489572f20ea3a49261381d37ca94a514fcf7c681ef86813913a980d5"
+    },
+    {
+      "commit": "2d9f8cc49629cb6a85969fa777c08ea094f486a7",
+      "title": "My Weird School #4-4,5 The Present",
+      "url": "history/2d9f8cc.html",
+      "bytes": 10465,
+      "sha256": "fe121a9608658fb2d603895d595e73a756a39fb593ddfca0b7a6e2bc16e06b89"
+    },
+    {
+      "commit": "cf440096b8ea9191ea90a200bc1f4f9262065e85",
+      "title": "My Weird School #4-3,4 The Principal Is Your Pal",
+      "url": "history/cf44009.html",
+      "bytes": 10495,
+      "sha256": "2f7feadb365b9daa3842a8a45e66927f6213bc8400a64ecc514bc4f815fc01d7"
+    },
+    {
+      "commit": "378ff4e593e950ab283953ab7d2e6fe9ee24d179",
+      "title": "My Weird School #4-1,2 The Flying Principal",
+      "url": "history/378ff4e.html",
+      "bytes": 10348,
+      "sha256": "b3237bef7ba2d7eb26250e434cc9797cbed8823f18d2579a4d5f7d9383c60e7d"
+    },
+    {
+      "commit": "eb5c25ce005bf2f0e08af04761a0cfb7823be9c2",
+      "title": "My Weird School #3-Ch 10,11. Just Admit It!",
+      "url": "history/eb5c25c.html",
+      "bytes": 10259,
+      "sha256": "571fc42ff7621f4fb7e86440391acb033bafe879880785dce80f0365d311bb25"
+    },
+    {
+      "commit": "f81536814d94b079face27f15865c933aa6ac042",
+      "title": "My Weird School #3-Ch 9. Mrs. Roopy's Problem",
+      "url": "history/f815368.html",
+      "bytes": 10043,
+      "sha256": "9aa074fbad3253f40e7a9c6a83edd59b935d7bef8d3984beb44dbe9144f594ff"
+    },
+    {
+      "commit": "faca800b1f92a2a41bd3212e38ec41946bf6490e",
+      "title": "My Weird School #3-Ch 8. Nursery Rhyme Week",
+      "url": "history/faca800.html",
+      "bytes": 10517,
+      "sha256": "ea0e2eb93d88d79ff6e26c0dfac4dafbacee1a224175cc3ebdc1fbde13087780"
+    },
+    {
+      "commit": "26d427a4d8f6fda02c540c2c4b5932d9ff4402f6",
+      "title": "My Weird School #3-6,7. Johnny Applesauce",
+      "url": "history/26d427a.html",
+      "bytes": 10681,
+      "sha256": "a17b535935ccd01ac2bd596822a83305806977df375f973ff3199656bfafedc2"
+    },
+    {
+      "commit": "2d3c81375b7878669443e03426ca82a19ac6fc04",
+      "title": "My Weird School #3-5 Chapter 5. Mrs. Roopy's Hero",
+      "url": "history/2d3c813.html",
+      "bytes": 10635,
+      "sha256": "10e437dc5df4d5064f3f213dfa505388ac044729e794fea9cbe916a86412c46b"
+    },
+    {
+      "commit": "7bf169d0f473c1153473b660789823414aaec58f",
+      "title": "My Weird School #3-3,4 George Washington's Teeth",
+      "url": "history/7bf169d.html",
+      "bytes": 10142,
+      "sha256": "1cb9bc32f9eed3abc0f0dd81796500ae5765332e04aeaf2247833646e0d00aa1"
+    },
+    {
+      "commit": "4294686f604adff0c5e90c9c3b62fba644066fd6",
+      "title": "My Weird School #3-1,2 Mrs. Roopy Is Loopy!",
+      "url": "history/4294686.html",
+      "bytes": 10060,
+      "sha256": "b9d0d7d2e1c8650f71dc284fd6aa6bf4c447b786697623e4b18f8b9a7e3f2527"
+    },
+    {
+      "commit": "00b2983a0ae9f8e96026c7c0a05b3aeec0aead78",
+      "title": "My Weird School #2-9&amp;10. The Big Stupid Art Contest",
+      "url": "history/00b2983.html",
+      "bytes": 10171,
+      "sha256": "0840c7968809fe0271044789db795896d7c8c37eaba4a7c8018737af9aa62e94"
+    },
+    {
+      "commit": "978bee3ba92d0857293210ccff103a69305e73de",
+      "title": "My Weird School #2-9&amp;10. The Big Stupid Art Contest",
+      "url": "history/978bee3.html",
+      "bytes": 9849,
+      "sha256": "a03d23b624b6dcc0e46a4ecd9eeb83b78cd86c50c1467399c0819420d80ee40a"
+    },
+    {
+      "commit": "b256abd25c5993cc64b99e56891e9f02788468f5",
+      "title": "7&amp;8. Performance Art &amp; The Friendship Picture",
+      "url": "history/b256abd.html",
+      "bytes": 9935,
+      "sha256": "a1bce9b9f3073cf3327640b9acffd4c0fe37a23342274c889414310facc8ec03"
+    },
+    {
+      "commit": "06ca30c91ca7d1969508b9e06beff05cd853ba2c",
+      "title": "7&amp;8. Performance Art &amp; The Friendship Picture",
+      "url": "history/06ca30c.html",
+      "bytes": 9749,
+      "sha256": "fe7adac136059dcedd4c9a8220e90f74e460ed3dbb49ac79561f7649c7abd11e"
+    },
+    {
+      "commit": "ceef903cdae1e3bea2b88bb8da25213c5de7e848",
+      "title": "My Weird School #2-6. The Museum of Hanging Garbage",
+      "url": "history/ceef903.html",
+      "bytes": 10171,
+      "sha256": "7d6b41aab90043f4e6ff95cc333a0890e90ca6179b445331a4128efc64313daa"
+    },
+    {
+      "commit": "94fcd92bcb92b37f31444bec1831637583afba28",
+      "title": "My Weird School #2-5. The Secret of the Teachers’ Lounge",
+      "url": "history/94fcd92.html",
+      "bytes": 10184,
+      "sha256": "eb4b2a141f61008595bce9e31f2443121929ff38cc4d0b7ddf081952d5993e32"
+    },
+    {
+      "commit": "fba8d024ed4db384d68fb28b08063ba9302ec3dd",
+      "title": "My Weird School #2-4. What a Mess!",
+      "url": "history/fba8d02.html",
+      "bytes": 9968,
+      "sha256": "77b677299abf35409a4b3666108f30ae89d35184ea546650d5a974b58989d905"
+    },
+    {
+      "commit": "e5fc7bbb8cc6aa075f9c1c8273592442eac4a23c",
+      "title": "#2-3. Weird People",
+      "url": "history/e5fc7bb.html",
+      "bytes": 11779,
+      "sha256": "146c9b94d332628b64d1e8581c8e70233ddc4d3e95f89c1b58371281957cc71f"
+    }
+  ]
+}
