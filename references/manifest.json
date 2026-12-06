@@ -47,6 +47,24 @@
       "url": "files/published-library.html",
       "bytes": 59479,
       "sha256": "65dcf51af221dcbd322c8f78e914be792ee225e31b511f11c426b2fa87dd7201"
+    },
+    {
+      "source": "_보존/_MWS/00_MWS04_NotebookLM_Master.json",
+      "url": "books/00_MWS04_NotebookLM_Master.json",
+      "bytes": 4714586,
+      "sha256": "c47742faa843b187a2f6c6a057d7dbe1b70e9269e375804ec4208d8437cae978"
+    },
+    {
+      "source": "_보존/_MWS/00_MWS13_NotebookLM_Master.json",
+      "url": "books/00_MWS13_NotebookLM_Master.json",
+      "bytes": 12305036,
+      "sha256": "2f949b339905aaf787952fd438d1a2474434763ddc7174f8b84f798b89d83172"
+    },
+    {
+      "source": "_보존/_MWS/00_MWS13_NotebookLM_Master.json.bak_20261110_152840",
+      "url": "books/00_MWS13_NotebookLM_Master.json.bak_20261110_152840",
+      "bytes": 12629706,
+      "sha256": "08b718098f5a2ab468255d3ee587ead3e7a511736474dacd58194d9f3bcf3869"
     }
   ],
   "history": [
