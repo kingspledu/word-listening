@@ -3,8 +3,8 @@
     {
       "source": "myweirdschool0203.html",
       "url": "files/myweirdschool0203.html",
-      "bytes": 59504,
-      "sha256": "e446d6a4b6b45dc39bcd95706c996745150b806843ec015c9e2b1ce7ad87d787"
+      "bytes": 59479,
+      "sha256": "65dcf51af221dcbd322c8f78e914be792ee225e31b511f11c426b2fa87dd7201"
     },
     {
       "source": "listening-library.json",
@@ -21,14 +21,14 @@
     {
       "source": "_work/build-library.cjs",
       "url": "files/build-library.cjs",
-      "bytes": 5877,
-      "sha256": "e9f43669dd489e7b132408554245bd64b19b5e37023430be195d6533dfd4216e"
+      "bytes": 5876,
+      "sha256": "e84807447dd4ad7f9e3a5a956897221f9869fde3dae2fe480397811159b3ad23"
     },
     {
       "source": "_work/verify-library.cjs",
       "url": "files/verify-library.cjs",
-      "bytes": 3514,
-      "sha256": "802c9d29ede44ef2649504585e33db5e5decf7499e224e498ff4c473d6029526"
+      "bytes": 3513,
+      "sha256": "05f44489de09d25ddb45190b6e347fd74ef36e731184e9659aff0622b4d7fff7"
     },
     {
       "source": "_work/library-1440.png",
