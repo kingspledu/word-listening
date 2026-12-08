@@ -2697,6 +2697,113 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lesson-11-5",
+          "title": "My Weird School #11-5. The Middle of Nowhere",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Mrs. Kormel drove",
+                  "코멀 선생님이 운전했다"
+                ],
+                [
+                  "a long time",
+                  "오랫동안"
+                ],
+                [
+                  "they still could not",
+                  "그들은 여전히 ~할 수 없었다"
+                ],
+                [
+                  "find the house",
+                  "그 집을 찾다"
+                ],
+                [
+                  "Mrs Kormel drove a long time, but they still could not find the house.",
+                  "코멀 선생님이 오랫동안 운전했지만, 그들은 여전히 그 집을 찾을 수 없었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "the bus was late",
+                  "버스가 늦었다"
+                ],
+                [
+                  "so the kids",
+                  "그래서 아이들은"
+                ],
+                [
+                  "would miss math",
+                  "수학 수업을 놓치게 될 것이다"
+                ],
+                [
+                  "DEAR time",
+                  "독서 시간"
+                ],
+                [
+                  "The bus was late, so the kids would miss math and DEAR time too.",
+                  "버스가 늦어서 아이들은 수학 수업과 독서 시간도 놓치게 되었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Ryan thought",
+                  "라이언은 ~라고 생각했다"
+                ],
+                [
+                  "detour was a tour",
+                  "우회가 관광이라고"
+                ],
+                [
+                  "Andrea told him",
+                  "안드레아가 그에게 알려 주었다"
+                ],
+                [
+                  "what it meant",
+                  "그게 무슨 뜻인지"
+                ],
+                [
+                  "Ryan thought a detour was a tour, but Andrea told him what it meant.",
+                  "라이언은 우회가 관광인 줄 알았지만, 안드레아가 그 말의 뜻을 알려 주었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Mrs. Kormel shouted",
+                  "코멀 선생님이 소리쳤다"
+                ],
+                [
+                  "when she saw",
+                  "그녀가 ~을 보았을 때"
+                ],
+                [
+                  "the road sign",
+                  "도로 표지판"
+                ],
+                [
+                  "and got mad",
+                  "그리고 화가 났다"
+                ],
+                [
+                  "Mrs Kormel shouted \"Bix blattinger!\" when she saw the road sign and got mad.",
+                  "코멀 선생님은 도로 표지판을 보고 화가 나서 ‘Bix blattinger!’라고 소리쳤습니다."
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
