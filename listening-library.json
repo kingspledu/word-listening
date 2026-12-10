@@ -2804,6 +2804,113 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lesson-11-6",
+          "title": "My Weird School #11-6 Fighting Evil Under the Bus",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Mrs. Kormel",
+                  "코멀 선생님"
+                ],
+                [
+                  "stopped the bus",
+                  "버스를 세웠다"
+                ],
+                [
+                  "at a house",
+                  "한 집 앞에서"
+                ],
+                [
+                  "honked the horn",
+                  "경적을 울렸다"
+                ],
+                [
+                  "Mrs Kormel stopped the bus at a house and honked the horn.",
+                  "코멀 선생님은 한 집 앞에서 버스를 세우고 경적을 울렸습니다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "a man",
+                  "한 남자"
+                ],
+                [
+                  "came outside",
+                  "밖으로 나왔다"
+                ],
+                [
+                  "with an umbrella",
+                  "우산을 쓰고"
+                ],
+                [
+                  "had clothes on",
+                  "옷을 입고 있었다"
+                ],
+                [
+                  "A man came outside with an umbrella, and he had clothes on.",
+                  "한 남자가 우산을 쓰고 밖으로 나왔는데, 그는 옷을 입고 있었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "he said",
+                  "그는 말했다"
+                ],
+                [
+                  "the boy's mother",
+                  "그 소년의 어머니"
+                ],
+                [
+                  "taken him to school",
+                  "그를 학교에 데려다 주었다"
+                ],
+                [
+                  "that morning",
+                  "그날 아침에"
+                ],
+                [
+                  "He said the boy's mother had taken him to school that morning.",
+                  "그는 그 소년의 어머니가 그날 아침에 그를 학교에 데려다 주었다고 말했습니다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Ryan and AJ",
+                  "라이언과 에이제이"
+                ],
+                [
+                  "asked the man",
+                  "그 남자에게 물었다"
+                ],
+                [
+                  "funny questions",
+                  "우스운 질문들을"
+                ],
+                [
+                  "went inside",
+                  "안으로 들어갔다"
+                ],
+                [
+                  "Ryan and AJ asked the man funny questions before he went inside.",
+                  "라이언과 에이제이는 그가 안으로 들어가기 전에 그 남자에게 우스운 질문들을 했습니다."
+                ]
+              ]
+            }
+          ]
         }
       ]
     },
