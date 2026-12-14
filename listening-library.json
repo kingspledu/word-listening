@@ -4957,6 +4957,974 @@
           ]
         }
       ]
+    },
+    {
+      "title": "My Weird School #11 (Complete Vol. 01–09)",
+      "chapters": [
+        {
+          "id": "lesson-11new-1",
+          "title": "My Weird School #11-1. Never Kiss Your Mom & Secret Language",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "A.J. played peewee football",
+                  "A.J.는 어린이 미식축구를 했고"
+                ],
+                [
+                  "on Saturday",
+                  "토요일에"
+                ],
+                [
+                  "and had no school",
+                  "그리고 학교에 가지 않았다"
+                ],
+                [
+                  "for two days.",
+                  "이틀 동안."
+                ],
+                [
+                  "A.J. played peewee football on Saturday and had no school for two days.",
+                  "A.J.는 토요일에 어린이 미식축구를 했고 이틀 동안 학교에 가지 않았다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "A.J.'s mom",
+                  "A.J.의 엄마는"
+                ],
+                [
+                  "reminded him",
+                  "그에게 일러 주었다"
+                ],
+                [
+                  "to follow many school rules",
+                  "많은 학교 규칙을 지키라고"
+                ],
+                [
+                  "before leaving home.",
+                  "집을 떠나기 전에."
+                ],
+                [
+                  "A.J.'s mom reminded him to follow many school rules before leaving home.",
+                  "A.J.의 엄마는 집을 떠나기 전에 그에게 많은 학교 규칙을 지키라고 일러 주었다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Mrs. Kormel pushed a button",
+                  "코멜 아주머니가 버튼을 눌렀고"
+                ],
+                [
+                  "and made",
+                  "만들었다"
+                ],
+                [
+                  "the magic STOP sign",
+                  "마법의 정지 표지판이"
+                ],
+                [
+                  "pop out.",
+                  "툭 튀어나오게."
+                ],
+                [
+                  "Mrs. Kormel pushed a button and made the magic STOP sign pop out.",
+                  "코멜 아주머니가 버튼을 눌러 마법의 정지 표지판이 툭 튀어나오게 했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "A.J. used",
+                  "A.J.는 사용했다"
+                ],
+                [
+                  "fancy football footwork",
+                  "현란한 미식축구 발놀림을"
+                ],
+                [
+                  "to dodge his mom",
+                  "엄마를 피해서"
+                ],
+                [
+                  "and run inside.",
+                  "안으로 뛰어 들어가기 위해."
+                ],
+                [
+                  "A.J. used fancy football footwork to dodge his mom and run inside.",
+                  "A.J.는 엄마를 피해 안으로 뛰어 들어가려고 현란한 미식축구 발놀림을 사용했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-2",
+          "title": "My Weird School #11-2. Secret Language & Head Exploded",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Andrea used",
+                  "안드레아는 사용했다"
+                ],
+                [
+                  "Mrs. Kormel's secret language",
+                  "코멜 아주머니의 비밀 언어를"
+                ],
+                [
+                  "and sat",
+                  "그리고 앉았다"
+                ],
+                [
+                  "right in front of A.J.",
+                  "A.J.의 바로 앞에."
+                ],
+                [
+                  "Andrea used Mrs. Kormel's secret language and sat right in front of A.J.",
+                  "안드레아는 코멜 아주머니의 비밀 언어를 사용하고 A.J.의 바로 앞에 앉았다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Andrea had discovered",
+                  "안드레아가 알아냈고"
+                ],
+                [
+                  "A.J.'s real name",
+                  "A.J.의 진짜 이름을"
+                ],
+                [
+                  "and told everyone",
+                  "모든 사람에게 말해 버렸다"
+                ],
+                [
+                  "at their school.",
+                  "그들의 학교에 있는."
+                ],
+                [
+                  "Andrea had discovered A.J.'s real name and told everyone at their school.",
+                  "안드레아는 A.J.의 진짜 이름을 알아내서 학교의 모든 사람에게 말해 버렸다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Andrea reminded the boys",
+                  "안드레아는 남자아이들에게 상기시켰다"
+                ],
+                [
+                  "about the big spelling test",
+                  "큰 받아쓰기 시험에 대해"
+                ],
+                [
+                  "and showed",
+                  "그리고 보여 주었다"
+                ],
+                [
+                  "flash cards.",
+                  "플래시 카드를."
+                ],
+                [
+                  "Andrea reminded the boys about the big spelling test and showed flash cards.",
+                  "안드레아는 남자아이들에게 큰 받아쓰기 시험을 상기시키고 플래시 카드를 보여 주었다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Andrea teased A.J.",
+                  "안드레아는 A.J.를 놀렸다"
+                ],
+                [
+                  "by calling",
+                  "부름으로써"
+                ],
+                [
+                  "his Striker Smith action figure",
+                  "그의 스트라이커 스미스 액션 피겨를"
+                ],
+                [
+                  "a doll.",
+                  "인형이라고."
+                ],
+                [
+                  "Andrea teased A.J. by calling his Striker Smith action figure a doll.",
+                  "안드레아는 A.J.의 스트라이커 스미스 액션 피겨를 인형이라고 부르며 놀렸다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-3",
+          "title": "My Weird School #11-3. Head Exploded & Are We There Yet?",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "The boys and girls",
+                  "남자아이들과 여자아이들이"
+                ],
+                [
+                  "screamed different songs louder",
+                  "서로 다른 노래를 더 크게 소리쳤고"
+                ],
+                [
+                  "and bounced around",
+                  "이리저리 뛰어다녔다"
+                ],
+                [
+                  "wildly.",
+                  "마구잡이로."
+                ],
+                [
+                  "The boys and girls screamed different songs louder and bounced around wildly.",
+                  "남자아이들과 여자아이들이 서로 다른 노래를 더 크게 소리치며 마구 뛰어다녔다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Mrs. Kormel wanted",
+                  "코멜 아주머니는 원했다"
+                ],
+                [
+                  "everyone to quiet down",
+                  "모두가 조용히 하기를"
+                ],
+                [
+                  "because Principal Mr. Klutz",
+                  "클러츠 교장 선생님이"
+                ],
+                [
+                  "was calling.",
+                  "전화하고 있었기 때문에."
+                ],
+                [
+                  "Mrs. Kormel wanted everyone to quiet down because Principal Mr. Klutz was calling.",
+                  "코멜 아주머니는 클러츠 교장 선생님이 전화하고 있어서 모두가 조용히 하기를 원했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "The custodian rescued Mr. Klutz",
+                  "관리인이 클러츠 교장 선생님을 구했다"
+                ],
+                [
+                  "by sticking",
+                  "붙여서"
+                ],
+                [
+                  "a toilet plunger",
+                  "변기 뚫어뻥을"
+                ],
+                [
+                  "on his head.",
+                  "그의 머리에."
+                ],
+                [
+                  "The custodian rescued Mr. Klutz by sticking a toilet plunger on his head.",
+                  "관리인은 클러츠 교장 선생님의 머리에 변기 뚫어뻥을 붙여서 그를 구했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "The students passed",
+                  "학생들은 전달했다"
+                ],
+                [
+                  "Mrs. Kormel's whispered message",
+                  "코멜 아주머니가 속삭인 메시지를"
+                ],
+                [
+                  "from row",
+                  "앞줄에서"
+                ],
+                [
+                  "to row.",
+                  "뒷줄로."
+                ],
+                [
+                  "The students passed Mrs. Kormel's whispered message from row to row.",
+                  "학생들은 코멜 아주머니가 속삭인 메시지를 앞줄에서 뒷줄로 전달했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-4",
+          "title": "My Weird School #11-4. The Middle of Nowhere",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "A.J. thought",
+                  "A.J.는 생각했다"
+                ],
+                [
+                  "they missed Show and Share, math,",
+                  "그들이 물건 소개 발표 시간과 수학을 놓쳤고,"
+                ],
+                [
+                  "and might miss",
+                  "그리고 놓칠지도 모른다고"
+                ],
+                [
+                  "DEAR reading time.",
+                  "DEAR 독서 시간을."
+                ],
+                [
+                  "A.J. thought they missed Show and Share, math, and might miss DEAR reading time.",
+                  "A.J.는 그들이 물건 소개 발표 시간과 수학을 놓쳤고, DEAR 독서 시간도 놓칠지도 모른다고 생각했다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Workers were fixing the road,",
+                  "일꾼들이 도로를 수리하고 있었다,"
+                ],
+                [
+                  "so Mrs. Kormel",
+                  "그래서 코멜 선생님은"
+                ],
+                [
+                  "had to take",
+                  "선택해야 했다"
+                ],
+                [
+                  "a different route.",
+                  "다른 길을."
+                ],
+                [
+                  "Workers were fixing the road, so Mrs. Kormel had to take a different route.",
+                  "일꾼들이 도로를 수리하고 있어서, 코멜 선생님은 다른 길로 가야 했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Ryan and Michael thought",
+                  "라이언과 마이클은 생각했다"
+                ],
+                [
+                  "Mrs. Kormel said",
+                  "코멜 선생님이 말했다고"
+                ],
+                [
+                  "a bad word",
+                  "나쁜 말을"
+                ],
+                [
+                  "in her secret language.",
+                  "그녀의 비밀 언어로."
+                ],
+                [
+                  "Ryan and Michael thought Mrs. Kormel said a bad word in her secret language.",
+                  "라이언과 마이클은 코멜 선생님이 그녀의 비밀 언어로 나쁜 말을 했다고 생각했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Big plants slapped",
+                  "큰 식물들이 철썩 때렸다"
+                ],
+                [
+                  "the bus windows",
+                  "버스 창문을"
+                ],
+                [
+                  "on a bumpy road",
+                  "울퉁불퉁한 길 위에서"
+                ],
+                [
+                  "like a rainy jungle.",
+                  "비 오는 정글 같은."
+                ],
+                [
+                  "Big plants slapped the bus windows on a bumpy road like a rainy jungle.",
+                  "비 오는 정글 같은 울퉁불퉁한 길 위에서 큰 식물들이 버스 창문을 철썩 때렸다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-5",
+          "title": "My Weird School #11-5. Fighting Evil Under the Bus",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "It looked like",
+                  "그것은 ~처럼 보였다"
+                ],
+                [
+                  "a normal house",
+                  "평범한 집"
+                ],
+                [
+                  "with a swing set",
+                  "그네 세트가 있는"
+                ],
+                [
+                  "and a parked car.",
+                  "그리고 주차된 차가 있는."
+                ],
+                [
+                  "It looked like a normal house with a swing set and a parked car.",
+                  "그것은 그네 세트와 주차된 차가 있는 평범한 집처럼 보였다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "The boy's dad",
+                  "그 소년의 아빠는"
+                ],
+                [
+                  "walked out",
+                  "걸어 나왔다"
+                ],
+                [
+                  "with an umbrella",
+                  "우산을 들고"
+                ],
+                [
+                  "and wore regular clothes outside.",
+                  "그리고 밖에서 평범한 옷을 입고 있었다."
+                ],
+                [
+                  "The boy's dad walked out with an umbrella and wore regular clothes outside.",
+                  "그 소년의 아빠는 우산을 들고 걸어 나왔고 밖에서 평범한 옷을 입고 있었다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "His mom drove him",
+                  "그의 엄마가 그를 태워다 주었다"
+                ],
+                [
+                  "to school",
+                  "학교에"
+                ],
+                [
+                  "so he was not late",
+                  "그가 늦지 않도록"
+                ],
+                [
+                  "on his first day.",
+                  "그의 첫날에."
+                ],
+                [
+                  "His mom drove him to school so he was not late on his first day.",
+                  "그의 엄마는 그가 첫날에 지각하지 않도록 그를 학교에 태워다 주었다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "The boy's dad",
+                  "그 소년의 아빠는"
+                ],
+                [
+                  "gave them",
+                  "그들에게 지어 보였다"
+                ],
+                [
+                  "a confused look",
+                  "어리둥절한 표정을"
+                ],
+                [
+                  "and went back inside his house.",
+                  "그리고 집 안으로 다시 들어갔다."
+                ],
+                [
+                  "The boy's dad gave them a confused look and went back inside his house.",
+                  "그 소년의 아빠는 그들에게 어리둥절한 표정을 짓고 집 안으로 다시 들어갔다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-6",
+          "title": "My Weird School #11-6. Striker Smith's Final Battle",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Mrs. Kormel held",
+                  "코멜 선생님은 들고 있었다"
+                ],
+                [
+                  "crushed Striker Smith,",
+                  "부서진 스트라이커 스미스를,"
+                ],
+                [
+                  "missing his head,",
+                  "머리가 없어지고,"
+                ],
+                [
+                  "one leg, and one arm.",
+                  "다리 하나와 팔 하나가 없는."
+                ],
+                [
+                  "Mrs. Kormel held crushed Striker Smith, missing his head, one leg, and one arm.",
+                  "코멜 선생님은 머리와 다리 하나, 팔 하나가 없어진 부서진 스트라이커 스미스를 들고 있었다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "A.J. said that",
+                  "A.J.는 말했다"
+                ],
+                [
+                  "Striker Smith belonged",
+                  "스트라이커 스미스가 속해 있다고"
+                ],
+                [
+                  "to a secret organization",
+                  "비밀 조직에"
+                ],
+                [
+                  "of crime fighters.",
+                  "범죄 소탕 대원들의."
+                ],
+                [
+                  "A.J. said that Striker Smith belonged to a secret organization of crime fighters.",
+                  "A.J.는 스트라이커 스미스가 범죄 소탕 대원들의 비밀 조직에 속해 있다고 말했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "The bus had",
+                  "버스에 생겼다"
+                ],
+                [
+                  "a flat tire,",
+                  "펑크 난 타이어가,"
+                ],
+                [
+                  "so they had to wait",
+                  "그래서 그들은 기다려야 했다"
+                ],
+                [
+                  "outside for help.",
+                  "밖에서 도움을."
+                ],
+                [
+                  "The bus had a flat tire, so they had to wait outside for help.",
+                  "버스 타이어에 펑크가 나서, 그들은 밖에서 도움을 기다려야 했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Striker Smith's sword",
+                  "스트라이커 스미스의 칼이"
+                ],
+                [
+                  "was stuck inside",
+                  "안에 꽂혀 있었다"
+                ],
+                [
+                  "the flat tire",
+                  "펑크 난 타이어"
+                ],
+                [
+                  "with his arm still attached.",
+                  "그의 팔이 여전히 붙은 채로."
+                ],
+                [
+                  "Striker Smith's sword was stuck inside the flat tire with his arm still attached.",
+                  "스트라이커 스미스의 칼이 그의 팔이 여전히 붙은 채로 펑크 난 타이어 안에 꽂혀 있었다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-7",
+          "title": "My Weird School #11-7. We Are Survivors",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Mrs. Kormel",
+                  "코멜 아주머니는"
+                ],
+                [
+                  "finally fixed",
+                  "마침내 고쳤다"
+                ],
+                [
+                  "the flat tire",
+                  "펑크 난 타이어를"
+                ],
+                [
+                  "with greasy hands and messy hair.",
+                  "기름때 묻은 손과 헝클어진 머리로."
+                ],
+                [
+                  "Mrs. Kormel finally fixed the flat tire with greasy hands and messy hair.",
+                  "코멜 아주머니는 마침내 기름때 묻은 손과 헝클어진 머리로 펑크 난 타이어를 고쳤다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Andrea complained loudly",
+                  "안드레아는 큰 소리로 불평했다"
+                ],
+                [
+                  "that the students",
+                  "학생들이 ~라고"
+                ],
+                [
+                  "might have missed",
+                  "놓쳤을지도 모른다"
+                ],
+                [
+                  "their social studies class.",
+                  "그들의 사회 수업을."
+                ],
+                [
+                  "Andrea complained loudly that the students might have missed their social studies class.",
+                  "안드레아는 학생들이 사회 수업을 놓쳤을지도 모른다고 큰 소리로 불평했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Mrs. Kormel drove off",
+                  "코멜 아주머니는 벗어나 몰았다"
+                ],
+                [
+                  "the wet road",
+                  "젖은 도로를"
+                ],
+                [
+                  "and got the bus",
+                  "그리고 버스가 ~되게 했다"
+                ],
+                [
+                  "stuck in a ditch.",
+                  "도랑에 빠진 상태로."
+                ],
+                [
+                  "Mrs. Kormel drove off the wet road and got the bus stuck in a ditch.",
+                  "코멜 아주머니는 젖은 도로 밖으로 차를 몰아 버스가 도랑에 빠지게 했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Mrs. Kormel sadly explained",
+                  "코멜 아주머니는 슬프게 설명했다"
+                ],
+                [
+                  "that her cell phone",
+                  "그녀의 휴대폰이"
+                ],
+                [
+                  "was dead",
+                  "배터리가 다 닳았다고"
+                ],
+                [
+                  "so they had to wait.",
+                  "그래서 그들은 기다려야 했다고."
+                ],
+                [
+                  "Mrs. Kormel sadly explained that her cell phone was dead so they had to wait.",
+                  "코멜 아주머니는 휴대폰 배터리가 다 닳아서 기다려야 한다고 슬프게 설명했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-8",
+          "title": "My Weird School #11-8. Mrs. Kormel Is Driving Us Crazy",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "A.J. suggested",
+                  "A.J.는 제안했다"
+                ],
+                [
+                  "that all twenty kids",
+                  "스무 명의 아이들이 모두"
+                ],
+                [
+                  "get out and push",
+                  "내려서 밀자고"
+                ],
+                [
+                  "the bus from the ditch.",
+                  "도랑에서 버스를."
+                ],
+                [
+                  "A.J. suggested that all twenty kids get out and push the bus from the ditch.",
+                  "A.J.는 스무 명의 아이들이 모두 내려서 도랑에서 버스를 밀자고 제안했다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Mrs. Kormel thought",
+                  "코멜 아주머니는 생각해 보았다"
+                ],
+                [
+                  "the idea over",
+                  "그 아이디어를 곰곰이"
+                ],
+                [
+                  "and told all the kids",
+                  "그리고 모든 아이들에게 말했다"
+                ],
+                [
+                  "to push from behind.",
+                  "뒤에서 밀라고."
+                ],
+                [
+                  "Mrs. Kormel thought the idea over and told all the kids to push from behind.",
+                  "코멜 아주머니는 그 생각을 곰곰이 해 보고 모든 아이들에게 뒤에서 밀라고 말했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "The kids pushed",
+                  "아이들은 밀었다"
+                ],
+                [
+                  "with all their might",
+                  "온 힘을 다해"
+                ],
+                [
+                  "until the heavy bus",
+                  "무거운 버스가 ~할 때까지"
+                ],
+                [
+                  "finally started moving forward.",
+                  "마침내 앞으로 움직이기 시작할."
+                ],
+                [
+                  "The kids pushed with all their might until the heavy bus finally started moving forward.",
+                  "아이들은 무거운 버스가 마침내 앞으로 움직이기 시작할 때까지 온 힘을 다해 밀었다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Mrs. Kormel steered",
+                  "코멜 아주머니는 운전대를 돌려 몰았다"
+                ],
+                [
+                  "the bus onto the road",
+                  "버스를 도로 위로"
+                ],
+                [
+                  "and promised to drive",
+                  "그리고 운전하겠다고 약속했다"
+                ],
+                [
+                  "carefully to school.",
+                  "학교까지 조심해서."
+                ],
+                [
+                  "Mrs. Kormel steered the bus onto the road and promised to drive carefully to school.",
+                  "코멜 아주머니는 버스를 도로 위로 몰고 학교까지 조심해서 운전하겠다고 약속했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-11new-9",
+          "title": "My Weird School #11-9. We Finally Meet the New Kid",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "The bus turned a corner",
+                  "버스는 모퉁이를 돌았다"
+                ],
+                [
+                  "and finally reached",
+                  "그리고 마침내 도착했다"
+                ],
+                [
+                  "the big sign",
+                  "큰 간판에"
+                ],
+                [
+                  "for Ella Mentry School.",
+                  "엘라 멘트리 학교의."
+                ],
+                [
+                  "The bus turned a corner and finally reached the big sign for Ella Mentry School.",
+                  "버스는 모퉁이를 돌아 마침내 엘라 멘트리 학교의 큰 간판에 도착했다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "The bus STOP sign",
+                  "버스 정지 표지판이"
+                ],
+                [
+                  "swung out by accident",
+                  "실수로 홱 펼쳐졌다"
+                ],
+                [
+                  "and smacked Mr. Klutz",
+                  "그리고 클러츠 교장 선생님을 철썩 때렸다"
+                ],
+                [
+                  "on his head.",
+                  "그의 머리에."
+                ],
+                [
+                  "The bus STOP sign swung out by accident and smacked Mr. Klutz on his head.",
+                  "버스 정지 표지판이 실수로 홱 펼쳐져 클러츠 교장 선생님의 머리를 철썩 때렸다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "The kids rushed off",
+                  "아이들은 우르르 뛰어내렸다"
+                ],
+                [
+                  "the bus",
+                  "버스에서"
+                ],
+                [
+                  "and told Mr. Klutz",
+                  "그리고 클러츠 교장 선생님께 말했다"
+                ],
+                [
+                  "why they arrived so late.",
+                  "왜 그들이 그렇게 늦게 도착했는지."
+                ],
+                [
+                  "The kids rushed off the bus and told Mr. Klutz why they arrived so late.",
+                  "아이들은 버스에서 우르르 뛰어내려 클러츠 교장 선생님께 왜 그렇게 늦게 도착했는지 말했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Mr. Klutz explained",
+                  "클러츠 교장 선생님은 설명했다"
+                ],
+                [
+                  "that Miss Daisy was sick",
+                  "데이지 선생님이 아프셨다고"
+                ],
+                [
+                  "and Ms. Todd came",
+                  "그리고 토드 선생님이 오셨다고"
+                ],
+                [
+                  "as a substitute.",
+                  "대체 교사로."
+                ],
+                [
+                  "Mr. Klutz explained that Miss Daisy was sick and Ms. Todd came as a substitute.",
+                  "클러츠 교장 선생님은 데이지 선생님이 아파서 토드 선생님이 대체 교사로 오셨다고 설명했다."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
