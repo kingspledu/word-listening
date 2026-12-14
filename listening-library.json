@@ -3882,6 +3882,1081 @@
           ]
         }
       ]
+    },
+    {
+      "title": "My Weird School #14",
+      "chapters": [
+        {
+          "id": "lesson-14-1",
+          "title": "My Weird School #14-1. Christmas, Hanukkah, and Kwanzaa",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Miss Holly,",
+                  "홀리 선생님은,"
+                ],
+                [
+                  "the Spanish teacher,",
+                  "스페인어 선생님인,"
+                ],
+                [
+                  "translated A.J.'s Spanish sentence",
+                  "A.J.의 스페인어 문장을 번역했다"
+                ],
+                [
+                  "at Ella Mentry School.",
+                  "엘라 멘트리 학교에서."
+                ],
+                [
+                  "Miss Holly, the Spanish teacher, translated A.J.'s Spanish sentence at Ella Mentry School.",
+                  "스페인어 선생님인 홀리 선생님은 엘라 멘트리 학교에서 A.J.의 스페인어 문장을 번역해 주었다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Andrea argued",
+                  "안드레아는 주장했다"
+                ],
+                [
+                  "that 'nother' was not",
+                  "'nother'가 아니라고"
+                ],
+                [
+                  "a real word",
+                  "진짜 단어가"
+                ],
+                [
+                  "inside her desk dictionary.",
+                  "그녀의 책상 사전 안에 있는."
+                ],
+                [
+                  "Andrea argued that 'nother' was not a real word inside her desk dictionary.",
+                  "안드레아는 'nother'가 자기 책상 사전에 없는 진짜 단어가 아니라고 주장했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Andrea was wearing",
+                  "안드레아는 쓰고 있었다"
+                ],
+                [
+                  "a hat",
+                  "모자를"
+                ],
+                [
+                  "that she made herself",
+                  "그녀가 직접 만든"
+                ],
+                [
+                  "in her knitting class.",
+                  "그녀의 뜨개질 수업에서."
+                ],
+                [
+                  "Andrea was wearing a hat that she made herself in her knitting class.",
+                  "안드레아는 뜨개질 수업에서 직접 만든 모자를 쓰고 있었다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "A.J. expected",
+                  "A.J.는 기대했다"
+                ],
+                [
+                  "test tubes and mad scientists,",
+                  "시험관과 미친 과학자들을,"
+                ],
+                [
+                  "but found",
+                  "하지만 발견했다"
+                ],
+                [
+                  "a plain Spanish room.",
+                  "평범한 스페인어 교실을."
+                ],
+                [
+                  "A.J. expected test tubes and mad scientists, but found a plain Spanish room.",
+                  "A.J.는 시험관과 미친 과학자들을 기대했지만 평범한 스페인어 교실을 발견했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-2",
+          "title": "My Weird School #14-2. Weird Words",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Miss Holly",
+                  "홀리 선생님은"
+                ],
+                [
+                  "taught the class",
+                  "반 아이들에게 가르쳤다"
+                ],
+                [
+                  "Spanish words",
+                  "스페인어 단어들을"
+                ],
+                [
+                  "for toupee, lifeguard, and a toilet.",
+                  "가발, 인명 구조원, 그리고 변기를 뜻하는."
+                ],
+                [
+                  "Miss Holly taught the class Spanish words for toupee, lifeguard, and a toilet.",
+                  "홀리 선생님은 반 아이들에게 가발, 인명 구조원, 변기를 뜻하는 스페인어 단어들을 가르쳤다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "A.J. thought",
+                  "A.J.는 생각했다"
+                ],
+                [
+                  "Principal Klutz needed a toupee",
+                  "클러츠 교장 선생님에게 가발이 필요하다고"
+                ],
+                [
+                  "because his head",
+                  "그의 머리가 ~이기 때문에"
+                ],
+                [
+                  "was completely bald.",
+                  "완전히 대머리였기."
+                ],
+                [
+                  "A.J. thought Principal Klutz needed a toupee because his head was completely bald.",
+                  "A.J.는 클러츠 교장 선생님의 머리가 완전히 대머리이기 때문에 가발이 필요하다고 생각했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Miss Holly said",
+                  "홀리 선생님은 말했다"
+                ],
+                [
+                  "someone might need to say",
+                  "누군가가 말해야 할지도 모른다고"
+                ],
+                [
+                  "a lifeguard's toupee",
+                  "인명 구조원의 가발이"
+                ],
+                [
+                  "fell in a toilet.",
+                  "변기에 빠졌다고."
+                ],
+                [
+                  "Miss Holly said someone might need to say a lifeguard's toupee fell in a toilet.",
+                  "홀리 선생님은 누군가가 인명 구조원의 가발이 변기에 빠졌다고 말해야 할지도 모른다고 했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Children in Mexico",
+                  "멕시코의 아이들은"
+                ],
+                [
+                  "put their shoes",
+                  "그들의 신발을 놓는다"
+                ],
+                [
+                  "on the balcony",
+                  "발코니 위에"
+                ],
+                [
+                  "to receive treats overnight.",
+                  "밤사이에 간식을 받기 위해."
+                ],
+                [
+                  "Children in Mexico put their shoes on the balcony to receive treats overnight.",
+                  "멕시코 아이들은 밤사이에 간식을 받기 위해 발코니에 신발을 내놓는다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-3",
+          "title": "My Weird School #14-3. Santa Klutz Is Coming to Town",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Miss Daisy",
+                  "데이지 선생님은"
+                ],
+                [
+                  "told the class",
+                  "반 아이들에게 말했다"
+                ],
+                [
+                  "to line up",
+                  "줄을 서라고"
+                ],
+                [
+                  "for a holiday school assembly.",
+                  "명절 학교 조회를 위해."
+                ],
+                [
+                  "Miss Daisy told the class to line up for a holiday school assembly.",
+                  "데이지 선생님은 반 아이들에게 명절 학교 조회를 위해 줄을 서라고 말했다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "The all-purpose room",
+                  "다목적실은"
+                ],
+                [
+                  "was decorated with",
+                  "~로 장식되어 있었다"
+                ],
+                [
+                  "big candy canes, snowmen,",
+                  "큰 지팡이 사탕, 눈사람,"
+                ],
+                [
+                  "and fake snow.",
+                  "그리고 가짜 눈으로."
+                ],
+                [
+                  "The all-purpose room was decorated with big candy canes, snowmen, and fake snow.",
+                  "다목적실은 큰 지팡이 사탕과 눈사람, 그리고 가짜 눈으로 장식되어 있었다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "A sleigh carrying Santa Claus",
+                  "산타클로스를 태운 썰매가"
+                ],
+                [
+                  "was lowered down",
+                  "아래로 내려왔다"
+                ],
+                [
+                  "onto the stage",
+                  "무대 위로"
+                ],
+                [
+                  "using ropes.",
+                  "밧줄을 사용하여."
+                ],
+                [
+                  "A sleigh carrying Santa Claus was lowered down onto the stage using ropes.",
+                  "산타클로스를 태운 썰매가 밧줄을 이용해 무대 위로 내려왔다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Mr. Klutz",
+                  "클러츠 교장 선생님은"
+                ],
+                [
+                  "took off his Santa hat",
+                  "그의 산타 모자를 벗고"
+                ],
+                [
+                  "and revealed",
+                  "그리고 드러냈다"
+                ],
+                [
+                  "his shiny bald head.",
+                  "그의 반짝이는 대머리를."
+                ],
+                [
+                  "Mr. Klutz took off his Santa hat and revealed his shiny bald head.",
+                  "클러츠 교장 선생님은 산타 모자를 벗고 반짝이는 대머리를 드러냈다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-4",
+          "title": "My Weird School #14-4. Secret Santa & Learning Spanish",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Andrea bragged to A.J.",
+                  "안드레아는 A.J.에게 자랑했다"
+                ],
+                [
+                  "that she acted",
+                  "그녀가 연기했다고"
+                ],
+                [
+                  "in The Nutcracker",
+                  "'호두까기 인형'에서"
+                ],
+                [
+                  "the previous year.",
+                  "작년에."
+                ],
+                [
+                  "Andrea bragged to A.J. that she acted in The Nutcracker the previous year.",
+                  "안드레아는 작년에 자신이 '호두까기 인형'에서 연기했다고 A.J.에게 자랑했다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Miss Daisy wrote",
+                  "데이지 선생님은 썼다"
+                ],
+                [
+                  "everyone's name",
+                  "모두의 이름을"
+                ],
+                [
+                  "on paper slips",
+                  "종이쪽지 위에"
+                ],
+                [
+                  "and put them in a fishbowl.",
+                  "그리고 그것들을 어항 안에 넣었다."
+                ],
+                [
+                  "Miss Daisy wrote everyone's name on paper slips and put them in a fishbowl.",
+                  "데이지 선생님은 모두의 이름을 종이쪽지에 써서 어항 안에 넣었다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Any student",
+                  "어떤 학생이든"
+                ],
+                [
+                  "who forgot a present",
+                  "선물을 잊어버린"
+                ],
+                [
+                  "would not be allowed",
+                  "허락되지 않을 것이었다"
+                ],
+                [
+                  "to receive one.",
+                  "하나를 받는 것이."
+                ],
+                [
+                  "Any student who forgot a present would not be allowed to receive one.",
+                  "선물을 잊어버린 학생은 누구든 선물을 받을 수 없을 것이었다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "The students lined up",
+                  "학생들은 줄을 섰다"
+                ],
+                [
+                  "in ZYX order",
+                  "ZYX 순서로"
+                ],
+                [
+                  "to pick names",
+                  "이름들을 뽑기 위해"
+                ],
+                [
+                  "from the fishbowl.",
+                  "어항에서."
+                ],
+                [
+                  "The students lined up in ZYX order to pick names from the fishbowl.",
+                  "학생들은 어항에서 이름을 뽑기 위해 ZYX 순서로 줄을 섰다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-5",
+          "title": "My Weird School #14-5. The Opposite of Hanukkah",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Miss Daisy told",
+                  "데이지 선생님은 말해 주셨다"
+                ],
+                [
+                  "the class",
+                  "반 아이들에게"
+                ],
+                [
+                  "about the holidays",
+                  "명절에 대해"
+                ],
+                [
+                  "for the December pageant",
+                  "12월 학예회를 위해"
+                ],
+                [
+                  "Miss Daisy told the class about the holidays for the December pageant.",
+                  "데이지 선생님은 12월 학예회를 위해 반 아이들에게 명절에 대해 말해 주셨다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "The Jewish people had",
+                  "유대인들은 가지고 있었다"
+                ],
+                [
+                  "one jar of oil,",
+                  "기름 한 병을,"
+                ],
+                [
+                  "and it lasted",
+                  "그리고 그것은 지속되었다"
+                ],
+                [
+                  "eight nights",
+                  "8일 밤 동안"
+                ],
+                [
+                  "The Jewish people had one jar of oil, and it lasted eight nights.",
+                  "유대인들은 기름 한 병을 가지고 있었고, 그것은 8일 밤 동안 지속되었다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "A.J.'s dad thought",
+                  "A.J.의 아빠는 생각했다"
+                ],
+                [
+                  "the tank was full,",
+                  "연료통이 가득 찼다고,"
+                ],
+                [
+                  "but the gas tank",
+                  "하지만 기름 탱크는"
+                ],
+                [
+                  "was empty",
+                  "비어 있었다"
+                ],
+                [
+                  "A.J.'s dad thought the tank was full, but the gas tank was empty.",
+                  "A.J.의 아빠는 연료통이 가득 찼다고 생각했지만, 기름 탱크는 비어 있었다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "A.J. thought",
+                  "A.J.는 생각했다"
+                ],
+                [
+                  "Jewish people put",
+                  "유대인들이 꽂는다고"
+                ],
+                [
+                  "Hanukkah candles in manure",
+                  "하누카 촛불을 거름에"
+                ],
+                [
+                  "instead of a menorah",
+                  "메노라 대신에"
+                ],
+                [
+                  "A.J. thought Jewish people put Hanukkah candles in manure instead of a menorah.",
+                  "A.J.는 유대인들이 메노라 대신 거름에 하누카 촛불을 꽂는다고 생각했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-6",
+          "title": "My Weird School #14-6. Is Santa Claus Real?",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Ms. LaGrange wore",
+                  "라그랑주 아주머니는 썼다"
+                ],
+                [
+                  "antler earmuffs",
+                  "사슴 뿔 귀마개를"
+                ],
+                [
+                  "on her head",
+                  "그녀의 머리에"
+                ],
+                [
+                  "to block out the noise",
+                  "소음을 막기 위해"
+                ],
+                [
+                  "Ms. LaGrange wore antler earmuffs on her head to block out the noise.",
+                  "라그랑주 아주머니는 소음을 막기 위해 머리에 사슴 뿔 귀마개를 썼다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Ryan put",
+                  "라이언은 놓았다"
+                ],
+                [
+                  "the slices of ham",
+                  "햄 조각들을"
+                ],
+                [
+                  "on the outside",
+                  "바깥쪽에"
+                ],
+                [
+                  "of his bread",
+                  "그의 빵의"
+                ],
+                [
+                  "Ryan put the slices of ham on the outside of his bread.",
+                  "라이언은 햄 조각들을 그의 빵 바깥쪽에 놓았다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Ryan saw",
+                  "라이언은 보았다"
+                ],
+                [
+                  "two different Santas",
+                  "서로 다른 두 산타를"
+                ],
+                [
+                  "and thought visiting every house",
+                  "그리고 모든 집을 방문하는 것이"
+                ],
+                [
+                  "was impossible",
+                  "불가능하다고 생각했다"
+                ],
+                [
+                  "Ryan saw two different Santas and thought visiting every house was impossible.",
+                  "라이언은 서로 다른 두 산타를 보았고 모든 집을 방문하는 것은 불가능하다고 생각했다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "A.J. thought",
+                  "A.J.는 생각했다"
+                ],
+                [
+                  "Elvis helped Santa",
+                  "엘비스가 산타를 돕는다고"
+                ],
+                [
+                  "make toys",
+                  "장난감을 만드는 것을"
+                ],
+                [
+                  "instead of Santa's elves",
+                  "산타의 요정들 대신에"
+                ],
+                [
+                  "A.J. thought Elvis helped Santa make toys instead of Santa's elves.",
+                  "A.J.는 산타의 요정들 대신 엘비스가 산타의 장난감 만들기를 돕는다고 생각했다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-7",
+          "title": "My Weird School #14-7. Getting Ready for the Pageant",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Andrea wanted",
+                  "안드레아는 원했다"
+                ],
+                [
+                  "to be the fairy,",
+                  "요정이 되기를,"
+                ],
+                [
+                  "and Emily wanted",
+                  "그리고 에밀리는 원했다"
+                ],
+                [
+                  "to sing a song",
+                  "노래를 부르기를"
+                ],
+                [
+                  "Andrea wanted to be the fairy, and Emily wanted to sing a song.",
+                  "안드레아는 요정이 되고 싶어 했고, 에밀리는 노래를 부르고 싶어 했다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Miss Holly made",
+                  "홀리 선생님은 정했다"
+                ],
+                [
+                  "the boys",
+                  "남자아이들을"
+                ],
+                [
+                  "the stage crew",
+                  "무대 스태프로"
+                ],
+                [
+                  "for scenery, props, and spotlight",
+                  "배경, 소품, 조명을 위한"
+                ],
+                [
+                  "Miss Holly made the boys the stage crew for scenery, props, and spotlight.",
+                  "홀리 선생님은 남자아이들을 배경, 소품, 조명을 맡는 무대 스태프로 정했다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Miss Holly wanted",
+                  "홀리 선생님은 원했다"
+                ],
+                [
+                  "the boys to dress up",
+                  "남자아이들이 분장하기를"
+                ],
+                [
+                  "like elves,",
+                  "요정처럼,"
+                ],
+                [
+                  "which seemed lame",
+                  "그것은 시시해 보였다"
+                ],
+                [
+                  "Miss Holly wanted the boys to dress up like elves, which seemed lame.",
+                  "홀리 선생님은 남자아이들이 요정처럼 분장하기를 원했는데, 그것은 시시해 보였다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "A.J. asked",
+                  "A.J.는 물어보았다"
+                ],
+                [
+                  "if the three boys",
+                  "남자아이 세 명이"
+                ],
+                [
+                  "could dress up",
+                  "분장해도 되는지"
+                ],
+                [
+                  "like Elvis instead",
+                  "대신 엘비스처럼"
+                ],
+                [
+                  "A.J. asked if the three boys could dress up like Elvis instead.",
+                  "A.J.는 남자아이 세 명이 대신 엘비스처럼 분장해도 되는지 물어보았다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-8",
+          "title": "My Weird School #14-8. My Genius Idea",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "AJ saw mistletoe",
+                  "AJ는 겨우살이를 보았다"
+                ],
+                [
+                  "hanging right over",
+                  "바로 위에 매달려 있는"
+                ],
+                [
+                  "the classroom doorway",
+                  "교실 출입구"
+                ],
+                [
+                  "at dismissal",
+                  "하교 시간에"
+                ],
+                [
+                  "AJ saw mistletoe hanging right over the classroom doorway at dismissal.",
+                  "AJ는 하교 시간에 교실 출입구 바로 위에 매달린 겨우살이를 보았습니다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Andrea kissed AJ",
+                  "안드레아가 AJ에게 뽀뽀했다"
+                ],
+                [
+                  "on the lips",
+                  "입술에"
+                ],
+                [
+                  "before he could",
+                  "그가 ~하기도 전에"
+                ],
+                [
+                  "stop her",
+                  "그녀를 막다"
+                ],
+                [
+                  "Andrea kissed AJ on the lips before he could stop her.",
+                  "안드레아는 AJ가 막기도 전에 그의 입술에 뽀뽀했습니다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "Ryan and Michael",
+                  "라이언과 마이클은"
+                ],
+                [
+                  "teased AJ",
+                  "AJ를 놀렸다"
+                ],
+                [
+                  "and asked",
+                  "그리고 물었다"
+                ],
+                [
+                  "when they would marry",
+                  "언제 결혼할 건지"
+                ],
+                [
+                  "Ryan and Michael teased AJ and asked when they would marry.",
+                  "라이언과 마이클은 AJ를 놀리며 언제 결혼할 건지 물었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "AJ thought about",
+                  "AJ는 ~을 생각했다"
+                ],
+                [
+                  "getting a face transplant",
+                  "안면 이식 수술을 받는 것"
+                ],
+                [
+                  "to look",
+                  "~처럼 보이기 위해"
+                ],
+                [
+                  "completely different",
+                  "완전히 다르게"
+                ],
+                [
+                  "AJ thought about getting a face transplant to look completely different.",
+                  "AJ는 완전히 다르게 보이기 위해 안면 이식 수술을 받는 것을 생각했습니다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-9",
+          "title": "My Weird School #14-9. The Arrival of Secret Santa",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "A sign",
+                  "안내문 하나가"
+                ],
+                [
+                  "at the cash register",
+                  "계산대에 있는"
+                ],
+                [
+                  "reminded AJ",
+                  "AJ에게 떠올리게 했다"
+                ],
+                [
+                  "about Emily's gift",
+                  "에밀리의 선물에 대해"
+                ],
+                [
+                  "A sign at the cash register reminded AJ about Emily's gift.",
+                  "계산대에 있는 안내문이 AJ에게 에밀리의 선물을 떠올리게 했습니다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "AJ changed his mind",
+                  "AJ는 마음을 바꿨다"
+                ],
+                [
+                  "because he wanted",
+                  "그가 원했기 때문에"
+                ],
+                [
+                  "his Secret Santa",
+                  "자신의 비밀 산타"
+                ],
+                [
+                  "present",
+                  "선물을"
+                ],
+                [
+                  "AJ changed his mind because he wanted his Secret Santa present.",
+                  "AJ는 자신의 비밀 산타 선물을 받고 싶어서 마음을 바꾸었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "His mom said",
+                  "그의 엄마는 말했다"
+                ],
+                [
+                  "the stores were crowded",
+                  "가게들이 붐빈다고"
+                ],
+                [
+                  "and traffic",
+                  "그리고 교통 체증이"
+                ],
+                [
+                  "was bad",
+                  "심하다고"
+                ],
+                [
+                  "His mom said the stores were crowded and traffic was bad.",
+                  "그의 엄마는 가게들이 붐비고 교통 체증이 심하다고 말했습니다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "AJ bought",
+                  "AJ는 샀다"
+                ],
+                [
+                  "two cheap goldfish",
+                  "값싼 금붕어 두 마리를"
+                ],
+                [
+                  "in a bag",
+                  "봉지에 담긴"
+                ],
+                [
+                  "for Emily's gift",
+                  "에밀리의 선물로"
+                ],
+                [
+                  "AJ bought two cheap goldfish in a bag for Emily's gift.",
+                  "AJ는 에밀리의 선물로 봉지에 담긴 값싼 금붕어 두 마리를 샀습니다."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lesson-14-10",
+          "title": "My Weird School #14-10. The Big Holiday Pageant",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "The three boys",
+                  "세 소년은"
+                ],
+                [
+                  "wore black jackets",
+                  "검은 재킷을 입었다"
+                ],
+                [
+                  "and greased hair",
+                  "그리고 기름으로 넘긴 머리를 했다"
+                ],
+                [
+                  "like Elvis",
+                  "엘비스처럼"
+                ],
+                [
+                  "The three boys wore black jackets and greased hair like Elvis.",
+                  "세 소년은 엘비스처럼 검은 재킷을 입고 머리를 기름으로 넘겼습니다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Dr. Carbles",
+                  "카블스 박사가"
+                ],
+                [
+                  "the Board of Education president",
+                  "교육위원회 회장인"
+                ],
+                [
+                  "sat",
+                  "앉아 있었다"
+                ],
+                [
+                  "in the front",
+                  "맨 앞줄에"
+                ],
+                [
+                  "Dr. Carbles, the Board of Education president, sat in the front.",
+                  "교육위원회 회장인 카블스 박사가 맨 앞줄에 앉아 있었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "They argued",
+                  "그들은 말다툼했다"
+                ],
+                [
+                  "because Ryan said",
+                  "라이언이 말했기 때문에"
+                ],
+                [
+                  "AJ shone the spotlight",
+                  "AJ가 스포트라이트를 비춘다고"
+                ],
+                [
+                  "too high",
+                  "너무 높이"
+                ],
+                [
+                  "They argued because Ryan said AJ shone the spotlight too high.",
+                  "라이언이 AJ가 스포트라이트를 너무 높이 비춘다고 말해서 그들은 말다툼했습니다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Emily and",
+                  "에밀리와"
+                ],
+                [
+                  "the giant reindeer",
+                  "거대한 순록이"
+                ],
+                [
+                  "fell onto Dr. Carbles",
+                  "카블스 박사 위로 떨어졌다"
+                ],
+                [
+                  "in front",
+                  "앞줄에 있는"
+                ],
+                [
+                  "Emily and the giant reindeer fell onto Dr. Carbles in front.",
+                  "에밀리와 거대한 순록은 앞줄의 카블스 박사 위로 떨어졌습니다."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
