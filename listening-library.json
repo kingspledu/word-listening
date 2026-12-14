@@ -2911,6 +2911,113 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lesson-11-7",
+          "title": "My Weird School #11-7. Striker Smith's Final Battle",
+          "source": "user-supplied",
+          "tests": [
+            {
+              "test": 1,
+              "items": [
+                [
+                  "Ryan pulled",
+                  "라이언이 당겼다"
+                ],
+                [
+                  "the string up",
+                  "줄을 위로"
+                ],
+                [
+                  "Striker Smith",
+                  "스트라이커 스미스는"
+                ],
+                [
+                  "was gone",
+                  "사라져 있었다"
+                ],
+                [
+                  "Ryan pulled the string up, and Striker Smith was gone.",
+                  "라이언이 줄을 끌어올렸고, 스트라이커 스미스는 사라져 있었습니다."
+                ]
+              ]
+            },
+            {
+              "test": 2,
+              "items": [
+                [
+                  "Mrs. Kormel",
+                  "코멜 부인이"
+                ],
+                [
+                  "came back",
+                  "돌아왔다"
+                ],
+                [
+                  "holding the broken toy",
+                  "부서진 장난감을 들고"
+                ],
+                [
+                  "in her hand",
+                  "그녀의 손에"
+                ],
+                [
+                  "Mrs Kormel came back holding the broken toy in her hand.",
+                  "코멜 부인은 손에 부서진 장난감을 들고 돌아왔습니다."
+                ]
+              ]
+            },
+            {
+              "test": 3,
+              "items": [
+                [
+                  "the bus had",
+                  "버스에 생겼다"
+                ],
+                [
+                  "a flat tire",
+                  "펑크 난 타이어"
+                ],
+                [
+                  "so the kids",
+                  "그래서 아이들은"
+                ],
+                [
+                  "had to wait outside",
+                  "밖에서 기다려야 했다"
+                ],
+                [
+                  "The bus had a flat tire, so the kids had to wait outside.",
+                  "버스 타이어에 펑크가 나서, 아이들은 밖에서 기다려야 했습니다."
+                ]
+              ]
+            },
+            {
+              "test": 4,
+              "items": [
+                [
+                  "Striker Smith's sword",
+                  "스트라이커 스미스의 칼이"
+                ],
+                [
+                  "was stuck",
+                  "꽂혀 있었다"
+                ],
+                [
+                  "right in",
+                  "바로 ~안에"
+                ],
+                [
+                  "the flat tire",
+                  "펑크 난 타이어"
+                ],
+                [
+                  "Striker Smith's sword was stuck right in the flat tire.",
+                  "스트라이커 스미스의 칼이 펑크 난 타이어에 바로 꽂혀 있었습니다."
+                ]
+              ]
+            }
+          ]
         }
       ]
     },

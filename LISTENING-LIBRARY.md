@@ -1,6 +1,6 @@
 # TTS library
 
-Historical learning sets record their original `sourceCommit` from the Git history of `myweirdschool0203.html`. The chapters `#11-5. The Middle of Nowhere` and `#11-6 Fighting Evil Under the Bus` use the supplied lesson text and record `source: "user-supplied"`.
+Historical learning sets record their original `sourceCommit` from the Git history of `myweirdschool0203.html`. The chapters `#11-5. The Middle of Nowhere`, `#11-6 Fighting Evil Under the Bus`, and `#11-7. Striker Smith's Final Battle` use the supplied lesson text and record `source: "user-supplied"`.
 
 Books, chapters, and TESTs are collapsed on initial load. English strings, Korean meanings, and item order are preserved from the selected source revisions.
 
@@ -11,7 +11,7 @@ Later corrections replace earlier versions of the same lesson. The two different
 | 2 | 6 | 24 | 120 |
 | 3 | 7 | 28 | 140 |
 | 4 | 9 | 36 | 180 |
-| 11 | 5 | 20 | 100 |
+| 11 | 6 | 24 | 120 |
 | 13 | 8 | 32 | 160 |
 
 `listening-library.json` holds the editable source data. The same data is embedded in the HTML under `libraryData` so the page also works without fetching a separate file. Keep both copies synchronized when updating lessons.
